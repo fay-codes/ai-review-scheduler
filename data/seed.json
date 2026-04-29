@@ -1,0 +1,112 @@
+[
+  {
+    "id": "eaaci-anaphylaxis-2025",
+    "title": "EAACI Anaphylaxis Guideline 2025 Update",
+    "type": "guideline",
+    "source": "European Academy of Allergy and Clinical Immunology",
+    "date": "2025-11-15",
+    "url": "https://www.eaaci.org/resources/guidelines/anaphylaxis-guideline.html",
+    "subspecialty": "anaphylaxis",
+    "readMin": 12,
+    "weight": 1.0
+  },
+  {
+    "id": "iuis-pid-classification-2024",
+    "title": "IUIS Phenotypic Classification of Inborn Errors of Immunity (2024)",
+    "type": "guideline",
+    "source": "International Union of Immunological Societies",
+    "date": "2024-10-01",
+    "url": "https://iuis.org/committees/iei/",
+    "subspecialty": "primary-immunodeficiency",
+    "readMin": 15,
+    "weight": 1.0
+  },
+  {
+    "id": "aaaai-igrt-2024",
+    "title": "AAAAI Practice Parameter: Immunoglobulin Replacement Therapy in Primary Immunodeficiency",
+    "type": "society-statement",
+    "source": "American Academy of Allergy, Asthma & Immunology",
+    "date": "2024-08-12",
+    "url": "https://www.aaaai.org/practice-resources/practice-parameters",
+    "subspecialty": "primary-immunodeficiency",
+    "readMin": 10,
+    "weight": 0.95
+  },
+  {
+    "id": "acaai-drug-allergy-2025",
+    "title": "ACAAI Drug Allergy Practice Parameter Update",
+    "type": "society-statement",
+    "source": "American College of Allergy, Asthma and Immunology",
+    "date": "2025-02-20",
+    "url": "https://acaai.org/practice-resources/practice-parameters/",
+    "subspecialty": "drug-allergy",
+    "readMin": 10,
+    "weight": 0.9
+  },
+  {
+    "id": "eaaci-food-oit-2025",
+    "title": "EAACI Position Paper: Oral Immunotherapy for IgE-mediated Food Allergy",
+    "type": "society-statement",
+    "source": "European Academy of Allergy and Clinical Immunology",
+    "date": "2025-06-10",
+    "url": "https://www.eaaci.org/resources/guidelines/",
+    "subspecialty": "food-allergy",
+    "readMin": 9,
+    "weight": 0.9
+  },
+  {
+    "id": "aaaai-cu-biologics-2024",
+    "title": "AAAAI/ACAAI Joint Statement on Biologics in Chronic Urticaria",
+    "type": "society-statement",
+    "source": "AAAAI / ACAAI",
+    "date": "2024-12-05",
+    "url": "https://www.aaaai.org/",
+    "subspecialty": "urticaria-angioedema",
+    "readMin": 8,
+    "weight": 0.9
+  },
+  {
+    "id": "jama-omalizumab-foodallergy-2024",
+    "title": "Omalizumab for Multi-Food Allergy: Phase 3 Trial Results (OUtMATCH)",
+    "type": "landmark-article",
+    "source": "New England Journal of Medicine",
+    "date": "2024-02-25",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2312382",
+    "subspecialty": "food-allergy",
+    "readMin": 12,
+    "weight": 0.95
+  },
+  {
+    "id": "lancet-dupilumab-eoe-2023",
+    "title": "Dupilumab in Eosinophilic Esophagitis: Pivotal Results",
+    "type": "landmark-article",
+    "source": "New England Journal of Medicine",
+    "date": "2023-12-22",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2205982",
+    "subspecialty": "atopic-dermatitis",
+    "readMin": 10,
+    "weight": 0.85
+  },
+  {
+    "id": "aria-rhinitis-2024",
+    "title": "ARIA 2024 Update: Allergic Rhinitis and Its Impact on Asthma",
+    "type": "guideline",
+    "source": "ARIA Initiative / EAACI",
+    "date": "2024-09-30",
+    "url": "https://www.aria-guidelines.org/",
+    "subspecialty": "rhinitis",
+    "readMin": 11,
+    "weight": 0.95
+  },
+  {
+    "id": "eaaci-ait-biomarkers-2025",
+    "title": "EAACI Task Force: Biomarkers for Allergen Immunotherapy Monitoring",
+    "type": "society-statement",
+    "source": "European Academy of Allergy and Clinical Immunology",
+    "date": "2025-01-18",
+    "url": "https://www.eaaci.org/resources/guidelines/",
+    "subspecialty": "immunotherapy-biologics",
+    "readMin": 9,
+    "weight": 0.88
+  }
+]
